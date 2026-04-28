@@ -33,7 +33,7 @@ This application helps users monitor and calculate various health metrics easily
 4. Open browser and go to:
 
    ```
-  http://localhost:8080/HealthFitnessCalculator)
+  http://localhost:8080/HealthFitnessCalculator
    ```
 
 ---
