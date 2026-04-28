@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='UTF-8'?><!-- Published by JAX-WS RI (http://jax-ws.java.net). RI's version is Metro/2.3.1-b419 (branches/2.3.1.x-7937; 2014-08-04T08:11:03+0000) JAXWS-RI/2.2.10-b140803.1500 JAXWS-API/2.2.11 JAXB-RI/2.2.10-b140802.1033 JAXB-API/2.2.12-b140109.1041 svn-revision#unknown. --><xs:schema xmlns:tns="http://healthfitness.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema" version="1.0" targetNamespace="http://healthfitness.org/">
+
+<xs:element name="calculateBMI" type="tns:calculateBMI"/>
+
+<xs:element name="calculateBMIResponse" type="tns:calculateBMIResponse"/>
+
+<xs:element name="calculateBodyFatPercentage" type="tns:calculateBodyFatPercentage"/>
+
+<xs:element name="calculateBodyFatPercentageResponse" type="tns:calculateBodyFatPercentageResponse"/>
+
+<xs:element name="calculateCaloriesBurnRate" type="tns:calculateCaloriesBurnRate"/>
+
+<xs:element name="calculateCaloriesBurnRateResponse" type="tns:calculateCaloriesBurnRateResponse"/>
+
+<xs:element name="calculateMenstrualCycle" type="tns:calculateMenstrualCycle"/>
+
+<xs:element name="calculateMenstrualCycleResponse" type="tns:calculateMenstrualCycleResponse"/>
+
+<xs:element name="determineAge" type="tns:determineAge"/>
+
+<xs:element name="determineAgeResponse" type="tns:determineAgeResponse"/>
+
+<xs:element name="displayUserInfo" type="tns:displayUserInfo"/>
+
+<xs:element name="displayUserInfoResponse" type="tns:displayUserInfoResponse"/>
+
+<xs:element name="recommendSleepHours" type="tns:recommendSleepHours"/>
+
+<xs:element name="recommendSleepHoursResponse" type="tns:recommendSleepHoursResponse"/>
+
+<xs:complexType name="calculateCaloriesBurnRate">
+<xs:sequence>
+<xs:element name="gender" type="xs:string" minOccurs="0"/>
+<xs:element name="weightKg" type="xs:double"/>
+<xs:element name="age" type="xs:int"/>
+<xs:element name="durationMinutes" type="xs:double"/>
+<xs:element name="met" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="calculateCaloriesBurnRateResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="determineAge">
+<xs:sequence>
+<xs:element name="ic" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="determineAgeResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="displayUserInfo">
+<xs:sequence>
+<xs:element name="name" type="xs:string" minOccurs="0"/>
+<xs:element name="ic" type="xs:string" minOccurs="0"/>
+<xs:element name="gender" type="xs:string" minOccurs="0"/>
+<xs:element name="weightKg" type="xs:double"/>
+<xs:element name="heightCm" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="displayUserInfoResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="calculateBMI">
+<xs:sequence>
+<xs:element name="weightKg" type="xs:double"/>
+<xs:element name="heightCm" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="calculateBMIResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="calculateBodyFatPercentage">
+<xs:sequence>
+<xs:element name="gender" type="xs:string" minOccurs="0"/>
+<xs:element name="bmi" type="xs:double"/>
+<xs:element name="age" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="calculateBodyFatPercentageResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:double"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="calculateMenstrualCycle">
+<xs:sequence>
+<xs:element name="startDate" type="xs:string" minOccurs="0"/>
+<xs:element name="endDate" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="calculateMenstrualCycleResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="recommendSleepHours">
+<xs:sequence>
+<xs:element name="age" type="xs:int"/>
+</xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="recommendSleepHoursResponse">
+<xs:sequence>
+<xs:element name="return" type="xs:string" minOccurs="0"/>
+</xs:sequence>
+</xs:complexType>
+</xs:schema>

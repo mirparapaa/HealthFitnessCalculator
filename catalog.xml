@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog" prefer="system">
+    <system systemId="http://localhost:8080/HealthFitnessCalculator/FitnessServer?wsdl" uri="src/conf/xml-resources/web-service-references/FitnessServer/wsdl/localhost_8080/HealthFitnessCalculator/FitnessServer.wsdl"/>
+    <system systemId="http://localhost:8080/HealthFitnessCalculator/FitnessServer?xsd=1" uri="src/conf/xml-resources/web-service-references/FitnessServer/wsdl/localhost_8080/HealthFitnessCalculator/FitnessServer.xsd_1.xsd"/>
+    <system systemId="http://localhost:8080/HealthFitness/HealthService?wsdl" uri="src/conf/xml-resources/web-service-references/HealthService/wsdl/localhost_8080/HealthFitness/HealthService.wsdl"/>
+    <system systemId="http://localhost:8080/HealthFitness/HealthService?xsd=1" uri="src/conf/xml-resources/web-service-references/HealthService/wsdl/localhost_8080/HealthFitness/HealthService.xsd_1.xsd"/>
+</catalog>
